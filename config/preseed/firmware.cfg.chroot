@@ -1,0 +1,9 @@
+# Firmware-Lizenzen vorab bestätigen.
+#
+# Diese Pakete fragen bei der Einrichtung, ob ihre Lizenz akzeptiert wird.
+# Beim Bauen antwortet niemand, ohne Vorgabe bricht der Build ab. Mit
+# --firmware-chroot true hat live-build das selbst erledigt; seit die
+# Firmware in config/package-lists/firmware.list.chroot ausgewählt wird,
+# steht es hier (gleiche Einträge wie in live-build).
+firmware-ipw2x00 firmware-ipw2x00/license/accepted boolean true
+firmware-ivtv firmware-ivtv/license/accepted boolean true
