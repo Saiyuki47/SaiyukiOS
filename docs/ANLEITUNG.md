@@ -150,6 +150,7 @@ Unter Windows geht das z. B. mit Rufus oder balenaEtcher.
 |----------------------------------|-----------------------------------------------------------------------|
 | Name, Version, Farben, Sprache   | `distro.conf`                                                         |
 | Programme hinzufügen/entfernen   | `config/package-lists/*.list.chroot` (ein Paketname pro Zeile)        |
+| Firmware (WLAN, Grafik, Sound …) | `config/package-lists/firmware.list.chroot`                           |
 | Logo, Hintergrund, Bootbild      | `branding/*.svg.in` (SVG mit Platzhaltern wie `@NAME@`, `@PRIMARY@`)  |
 | ASCII-Logo (fastfetch, Login)    | `branding/ascii-logo.txt` (`$1` = grün, `$2` = weiß)                  |
 | Plasma-Design, SDDM, Dolphin     | `config/hooks/live/0300-desktop-defaults.hook.chroot`                 |

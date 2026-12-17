@@ -1,0 +1,33 @@
+# Firmware für PCs und Laptops
+# Grundlage ist Debians Auswahl für Live-Systeme (live-task-non-free-firmware-pc).
+# Firmware für Server, Netzwerk-Switches, Rechenzentrums-GPUs, ARM-Chips und
+# Raspberry Pi bleibt draußen (spart rund 240 MB). Bei Bedarf hier ergänzen,
+# alle verfügbaren Pakete: apt-cache search --names-only '^firmware-'
+
+# Prozessoren (Sicherheits- und Fehlerkorrekturen)
+intel-microcode
+amd64-microcode
+
+# Grafik
+firmware-amd-graphics
+firmware-intel-graphics
+firmware-nvidia-graphics
+
+# WLAN und Bluetooth
+firmware-iwlwifi
+firmware-atheros
+firmware-realtek
+firmware-mediatek
+firmware-brcm80211
+firmware-ipw2x00
+bluez-firmware
+
+# Sound (Intel-Laptops, Verstärker von Cirrus Logic)
+firmware-sof-signed
+firmware-intel-sound
+firmware-cirrus
+
+# Sonstiges (u. a. Webcams, Kartenleser, ältere Netzwerkchips)
+firmware-linux-free
+firmware-misc-nonfree
+firmware-intel-misc

@@ -7,6 +7,10 @@ set -e
 # Hinweis zu --archive-areas: "contrib" fehlt absichtlich. Sonst nimmt
 # live-build Firmware-"Installer" mit (z. B. firmware-b43-installer), die beim
 # Bauen fremde Dateien aus dem Internet laden.
+#
+# --firmware-chroot false: live-build würde sonst JEDE Firmware einbauen, auch
+# für Server, Switches und ARM-Chips. Die Auswahl für PCs und Laptops steht in
+# config/package-lists/firmware.list.chroot.
 
 lb config noauto \
 	--mode debian \
@@ -19,7 +23,7 @@ lb config noauto \
 	--debian-installer none \
 	--security true \
 	--updates true \
-	--firmware-chroot true \
+	--firmware-chroot false \
 	--mirror-bootstrap "${BUILD_MIRROR}" \
 	--mirror-chroot "${BUILD_MIRROR}" \
 	--mirror-chroot-security "${BUILD_MIRROR_SECURITY}" \
