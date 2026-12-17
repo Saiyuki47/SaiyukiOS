@@ -15,7 +15,7 @@ Logo, Hintergrundbild und Bootbild werden daraus automatisch erzeugt.
 | Desktop       | KDE Plasma 6, Wayland-Sitzung als Standard, auch der Anmeldebildschirm (SDDM) |
 | Design        | Eigenes globales Design „SaiyukiOS“ (Breeze Dunkel, grüner Akzent), Blatt-Logo |
 | Dateimanager  | Dolphin mit Vorschaubildern für Videos, PDFs, Bilder usw.                     |
-| Programme     | Firefox ESR, LibreOffice, VLC, Kate, Okular, Gwenview, Spectacle, Discover …  |
+| Programme     | Firefox ESR, VLC, Kate, Okular, Gwenview, Spectacle, Discover … (LibreOffice per Discover) |
 | NVIDIA        | Treiber 595 inkl. RTX 50, 550 für GTX 750–1080, automatische Wahl, Unnötiges wird entfernt |
 | Terminal      | Konsole begrüßt mit `fastfetch` und dem ASCII-Blatt                           |
 | Installer     | Calamares mit eigenem Logo, Farben und Diashow                                |

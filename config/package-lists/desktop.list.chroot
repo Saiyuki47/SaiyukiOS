@@ -24,8 +24,16 @@ breeze-gtk-theme
 
 # Deutsche Sprachpakete
 task-german
-task-german-desktop
 task-german-kde-desktop
+# Statt task-german-desktop: das Paket empfiehlt die deutschen LibreOffice-Sprachpakete
+# und würde so ganz LibreOffice mitziehen. Übernommen wird nur der Rest davon.
+firefox-esr-l10n-de
+hunspell-de-de
+hunspell-de-at
+hunspell-de-ch
+hyphen-de
+mythes-de
+mythes-de-ch
 # Deutsche Tastatur auch auf der Textkonsole und bei der LUKS-Passwortabfrage
 console-setup
 

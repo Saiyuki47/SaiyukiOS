@@ -16,12 +16,8 @@ kde-spectacle
 kcalc
 partitionmanager
 
-# Internet, Büro, Multimedia
+# Internet und Multimedia (LibreOffice bei Bedarf über Discover nachinstallieren)
 firefox-esr
-libreoffice-writer
-libreoffice-calc
-libreoffice-impress
-libreoffice-qt6
 vlc
 
 # Werkzeuge
